@@ -1,3 +1,6 @@
 type atiga_pixelprops_prop, property_type;
 
 get_prop(domain, atiga_pixelprops_prop)
+
+# Play Integrity staging props, served to DroidGuard by bionic
+type pif_prop, property_type;

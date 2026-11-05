@@ -1,0 +1,3 @@
+# DroidGuard reads the staged Play Integrity props through bionic
+# Android 10 has no gmscore_app domain; GMS core (DroidGuard) runs as priv_app
+get_prop(priv_app, pif_prop)
