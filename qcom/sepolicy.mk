@@ -1,6 +1,6 @@
 #
 # This policy configuration will be used by all qcom products
-# that inherit from PixelExperience
+# that inherit from AtigaOS
 #
 
 ifeq ($(TARGET_COPY_OUT_VENDOR), vendor)
@@ -10,19 +10,19 @@ endif
 endif
 
 BOARD_PLAT_PRIVATE_SEPOLICY_DIR += \
-    device/custom/sepolicy/qcom/private
+    device/atiga/sepolicy/qcom/private
 
 ifeq ($(TARGET_USES_PREBUILT_VENDOR_SEPOLICY), true)
 BOARD_PLAT_PRIVATE_SEPOLICY_DIR += \
-    device/custom/sepolicy/qcom/dynamic \
-    device/custom/sepolicy/qcom/system
+    device/atiga/sepolicy/qcom/dynamic \
+    device/atiga/sepolicy/qcom/system
 else
 BOARD_SEPOLICY_DIRS += \
-    device/custom/sepolicy/qcom/dynamic \
-    device/custom/sepolicy/qcom/vendor
+    device/atiga/sepolicy/qcom/dynamic \
+    device/atiga/sepolicy/qcom/vendor
 endif
 
 ifneq ($(filter msm8226 msm8610 msm8974 msm8909 msm8916 msm8952 msm8992 msm8994,$(TARGET_BOARD_PLATFORM)),)
 BOARD_SEPOLICY_DIRS += \
-    device/lineage/sepolicy/qcom/legacy-vendor
+    device/atiga/sepolicy/qcom/legacy-vendor
 endif
