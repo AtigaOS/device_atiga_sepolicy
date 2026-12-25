@@ -23,3 +23,6 @@
 
 # Pocket judge
 /sys/kernel/pocket_judge(/.*)?	        u:object_r:pocket_judge_sysfs:s0
+
+# Spoofing props
+/data/spoofing(/.*)?                    u:object_r:atiga_spoofing_file:s0

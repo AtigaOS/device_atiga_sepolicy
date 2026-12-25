@@ -1,0 +1,6 @@
+type_transition init system_data_file:dir atiga_spoofing_file;
+
+allow init atiga_spoofing_file:dir create_dir_perms;
+
+allow appdomain atiga_spoofing_file:dir search;
+allow appdomain atiga_spoofing_file:file r_file_perms;
